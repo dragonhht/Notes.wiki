@@ -31,7 +31,7 @@ yum_conf() {
 	fi
 	mv ./*.repo base/
 	touch centos.repo
-	echo -e "[centos]\nname=centos\nbaseurl=file:///yum\nenables=1\ngpgcheck=0" > centos.repo
+	echo -e "[centos]\nname=centos\nbaseurl=file:///yum\nenabled=1\ngpgcheck=0" > centos.repo
 	yum list 
 }
 
