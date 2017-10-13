@@ -1,5 +1,5 @@
 Welcome to the Notes wiki!
-```
+```bash
 #! /bin/bash
 
 mount_iso() {
